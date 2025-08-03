@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  font-family: "Libre Franklin", sans-serif;
+  font-optical-sizing: auto;
+  /* font-weight: ; */
+  font-style: normal;
+  display: flex;
+  justify-content: center;
+}
+
+.container{
+    display: grid;
+    margin: 5rem;
+    flex-direction: column;
+    /* justify-content: center; */
+}
+
+.logo{
+    justify-self: center;
+}
+
+.soon{
+    justify-self: center;
+    font-size: 50px;
+    margin: 3rem 0 0 0;
+    color: hsl(0, 0%, 59%);
+    font-weight: 300;
+}
+
+span{
+    color: black;
+    font-weight: bold;
+}
+
+.sub{
+    justify-self: center;
+    margin: 1.5rem;
+    font-weight: 400;
+    font-size: large;
+}
+
+form{
+    justify-self: center;
+    display: flex;
+    justify-content: center;
+    width: 680px;
+    gap: 1rem;
+    margin: 2rem 0 3rem 0;
+}
+
+input{
+    border-radius: 50px;
+    border: 1px solid hsl(223, 100%, 88%);
+    padding: 1rem;
+    width: 70%;
+}
+
+button{
+    border-radius: 50px;
+    width: 30%;
+    border: hsl(223, 100%, 28%);
+    background-color: hsl(223, 87%, 63%);
+    color: white;
+    box-shadow: 0 0 5px 0 hsl(223, 100%, 28%);
+    font-family: "Libre Franklin", sans-serif;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.img{
+    width: 700px;
+    margin: 4rem 5rem;
+}
+
+.icons{
+    justify-self: center;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    justify-content: center;
+}
+
+.fab{
+    background-color: #fff;
+    border: 1px solid hsl(223, 100%, 88%);
+    border-radius: 50%;
+    display: flex;
+    padding: .5rem;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    color: hsl(223, 87%, 63%);
+    margin: 2rem 0 1.5rem 0;
+    cursor: pointer;
+}
+
+.fab:hover{
+    background-color: hsl(223, 87%, 63%);
+    color: #fff;
+}
+
+.copyright{
+    justify-self: center;
+    color: hsl(0, 0%, 59%);
+    font-size: 14px;
+}
+
+.error{
+    color: hsl(354, 100%, 66%);
+    margin-left: 100px;
+    margin-top: -2rem;
+    display: none;
+}
